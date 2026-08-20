@@ -86,7 +86,7 @@ export const InputScreen: React.FC<InputScreenProps> = ({
 
         {/* Hero Title */}
         <h1 className="text-2xl sm:text-3xl md:text-4xl text-[#864e5a] mb-3 font-bold tracking-tight">
-          오늘 하루, 어떤 일이 기다리고 있을까요? ✨
+          오늘의 운세는? ✨
         </h1>
         <p className="text-base sm:text-lg text-[#514345]/90 mb-8 sm:mb-10 font-medium">
           생년월일을 입력하고 오늘의 운세를 확인해보세요.
@@ -222,7 +222,7 @@ export const InputScreen: React.FC<InputScreenProps> = ({
       <div className="w-full bubble-card p-6 sm:p-8 text-center flex flex-col items-center gap-2.5">
         <h2 className="text-lg sm:text-xl font-bold text-[#864e5a] flex items-center justify-center gap-2">
           <Info className="w-5 h-5 text-[#FFB7C5]" />
-          오늘의 운세란?
+          오늘의 운세는?
         </h2>
         <p className="text-sm sm:text-base text-[#514345] leading-relaxed max-w-lg">
           운세는 하루의 흐름을 가늠해보는 작은 힌트입니다. 지나치게 맹신하기보다는, 긍정적인 에너지를 얻는 재미로 참고해주세요. 당신의 하루를 응원합니다. 🌸
